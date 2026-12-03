@@ -1,66 +1,103 @@
 proxies:
 - cipher: aes-256-gcm
-  name: NodeHub | 🇺🇸US_1|589KB/s
+  name: NodeHub | 🇺🇸US_1|1.4MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 193.151.160.9
+  server: 185.230.230.18
   type: ss
 - cipher: aes-256-gcm
-  name: NodeHub | 🇺🇸US_2|1.4MB/s
+  name: NodeHub | 🇺🇸US_2|1.9MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.107.188
+  server: 45.86.51.18
   type: ss
 - cipher: aes-256-gcm
-  name: NodeHub | 🇺🇸US_3|1.7MB/s
+  name: NodeHub | 🇺🇸US_3|1.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.100.39
+  server: 149.40.57.134
   type: ss
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  name: NodeHub | 🇺🇸US_4|1.1MB/s
-  network: http
-  port: 52080
-  server: 107.172.18.132
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-- name: NodeHub | 🇺🇸US_5|551KB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  skip-cert-verify: false
-  type: socks5
-  username: u_rb1dba2
 - cipher: aes-256-gcm
-  name: NodeHub | 🇺🇸US_6|918KB/s
+  name: NodeHub | 🇺🇸US_4|1.8MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 169.197.140.247
+  port: 19999
+  server: 167.88.63.99
+  type: ss
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_5|1.2MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.225
+  type: ss
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_6|518KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.36.123
+  type: ss
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_7|2.1MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.133
+  type: ss
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_8|1.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.138
+  type: ss
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_9|705KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.231
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: NodeHub | 🇺🇸US_10|1.6MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: '443'
+  server: 8.211.38.49
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: NodeHub | 🇺🇸US_7|871KB/s
+  name: NodeHub | 🇺🇸US_11|543KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 185.215.132.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_12|1.1MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 38.107.226.140
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_13|1.1MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 66.163.125.120
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: NodeHub | 🇺🇸US_14|945KB/s
   password: itzvpn@321
   port: '8388'
-  server: 136.148.77.250
+  server: 40.160.86.43
   type: ss
   udp: true
 - client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: NodeHub | 🇺🇸US_8|918KB/s
+  name: NodeHub | 🇺🇸US_15|668KB/s
   network: tcp
   port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 38.83.114.83
+  server: 38.121.43.108
   servername: cloudflare.com
   tls: true
   type: vless
@@ -69,7 +106,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: NodeHub | 🇺🇸US_9|995KB/s
+  name: NodeHub | 🇺🇸US_16|1.6MB/s
   network: tcp
   port: '443'
   reality-opts:
@@ -83,27 +120,118 @@ proxies:
   uuid: 850ac478-9838-488d-808f-7a520ed7ab7b
   xudp: true
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: NodeHub | 🇺🇸US_10|912KB/s
+  name: NodeHub | 🇺🇸US_17|1.2MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
+    short-id: ''
+  server: xray2-direct-mci1-fs-ce.freesocks.work
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 87eb2442-687d-4512-b95c-ba8f3d664a1a
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision-udp443
+  name: NodeHub | 🇺🇸US_18|590KB/s
   network: tcp
   port: '443'
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-  server: 169.40.42.168
+  server: 169.40.42.231
   servername: yahoo.com
   tls: true
   type: vless
   udp: true
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇺🇸US_19|3.1MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.35
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  xudp: true
+- alpn:
+  - networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇺🇸US_20|2.3MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.89
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇺🇸US_21|535KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 169.40.42.90
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇺🇸US_22|731KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+  server: 162.35.173.194
+  servername: e293c7t.us3.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇺🇸US_11|604KB/s
+  name: NodeHub | 🇺🇸US_23|1.4MB/s
+  network: tcp
+  port: '18000'
+  server: 84.17.41.2
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇺🇸US_24|1.5MB/s
   network: tcp
   port: 1270
-  server: 142.202.48.87
+  server: 167.88.63.99
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -113,10 +241,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇺🇸US_12|563KB/s
+  name: NodeHub | 🇺🇸US_25|906KB/s
   network: tcp
   port: 1270
-  server: 38.91.107.84
+  server: 169.197.142.68
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -126,10 +254,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇺🇸US_13|1.1MB/s
+  name: NodeHub | 🇺🇸US_26|1.4MB/s
   network: tcp
   port: 1270
-  server: 38.91.100.16
+  server: 162.251.62.31
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -137,13 +265,66 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: NodeHub | 🇺🇸US_14|556KB/s
+  name: NodeHub | 🇺🇸US_27|1.4MB/s
+  network: tcp
+  port: 1270
+  server: 38.107.226.5
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇺🇸US_28|620KB/s
+  network: tcp
+  port: 18000
+  server: 38.110.1.246
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇺🇸US_29|724KB/s
+  network: tcp
+  port: 1270
+  server: 38.64.138.135
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇺🇸US_30|1.1MB/s
+  network: tcp
+  port: 1270
+  server: 66.163.125.149
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇺🇸US_31|2.2MB/s
   network: tcp
   port: '18000'
   server: 38.110.1.246
-  servername: guanwang.awsno.com
+  servername: 38.110.1.246
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -152,24 +333,11 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: NodeHub | 🇺🇸US_15|569KB/s
+  name: NodeHub | 🇺🇸US_32|1.3MB/s
   network: tcp
-  port: 1270
-  server: 38.91.106.159
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇺🇸US_16|748KB/s
-  network: tcp
-  port: 18000
+  port: '18000'
   server: 84.17.41.2
-  servername: community.fastly.steamstatic.com
+  servername: bj1aa2zyjxyamyuk.v.3dns.vip
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -178,7 +346,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: NodeHub | 🇺🇸US_17|1.1MB/s
+  name: NodeHub | 🇺🇸US_33|1.7MB/s
   network: tcp
   port: '18000'
   server: 84.17.41.2
@@ -189,11 +357,56 @@ proxies:
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
+- alterId: 0
+  cipher: auto
+  name: NodeHub | 🇺🇸US_34|1009KB/s
+  network: tcp
+  port: '18000'
+  server: 84.17.41.2
+  servername: jp01.a0a.xyz
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+  name: NodeHub | 🇺🇸US_35|935KB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  server: 162.35.101.177
+  servername: 0592efg.us8.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xudp: true
+- client-fingerprint: ios
+  encryption: none
+  name: NodeHub | 🇺🇸US_36|550KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo
+    short-id: 124d6c010d03e1af
+  server: 179e8ft.us3.h1clayd.click
+  servername: 179e8ft.us3.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
+  xudp: true
 - client-fingerprint: edge
   encryption: none
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-  name: NodeHub | 🇺🇸US_18|1.1MB/s
+  name: NodeHub | 🇺🇸US_37|1.4MB/s
   network: grpc
   port: '443'
   reality-opts:
@@ -206,21 +419,25 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   xudp: true
-- client-fingerprint: qq
-  encryption: none
-  name: NodeHub | 🇺🇸US_19|585KB/s
-  network: xhttp
+- cipher: rc4-md5
+  name: NodeHub | 🇺🇸US_38|1.2MB/s
+  password: 14fFPrbezE3HDZzsMOr6
+  port: '8080'
+  server: 107.151.182.197
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇺🇸US_39|2.6MB/s
+  network: raw
   port: '443'
   reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  server: 196.196.149.34
-  servername: 35295cx.us8.h1clayd.click
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  server: 185.95.231.156
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xhttp-opts:
-    mode: auto
-    path: /1812842934d4
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
   xudp: true
