@@ -1,134 +1,68 @@
 proxies:
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|1.3MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- name: NodeHub | 🇸🇬SG_2|1.3MB/s
-  network: ws
-  port: 8080
-  server: 104.18.37.228
-  tls: false
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-    path: /
-- auth: UTMHi2CdZDhmWKEeBcdL9r3q
-  name: NodeHub | 🇸🇬SG_3|1.2MB/s
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
-  port: 443
-  server: 156.59.254.122
-  skip-cert-verify: true
-  sni: sg.zen.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: NodeHub | 🇸🇬SG_4|791KB/s
-  network: ws
-  port: '8080'
-  server: 104.18.30.133
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/48.0.2564.109 Safari/537.36
-    path: /
-  xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: NodeHub | 🇸🇬SG_5|563KB/s
-  network: ws
-  port: '443'
-  server: 170.114.52.2
-  servername: matrix.phonicsindia.mobi
-  tls: true
-  type: vless
-  udp: true
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/35.0.1916.153 Safari/537.36
-    path: /
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_6|943KB/s
-  network: ws
-  port: '8443'
-  server: 141.193.213.21
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_7|652KB/s
-  network: tcp
-  port: 1270
-  server: 149.88.107.51
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: NodeHub | 🇸🇬SG_8|1.0MB/s
+  name: NodeHub | 🇸🇬SG_1|1.2MB/s
   network: tcp
-  port: 443
+  port: '52014'
   reality-opts:
-    public-key: 0ff63cqYj-fTKZIwTYYiDecJe94zck8C-eNozU_MtSY
-    short-id: d52e40c2a77db5ce
-  server: 156.59.254.122
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.88.106.72
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
-- client-fingerprint: chrome
-  name: NodeHub | 🇸🇬SG_9|860KB/s
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- encryption: none
+  name: NodeHub | 🇸🇬SG_2|1.3MB/s
   network: ws
-  port: '443'
-  server: 172.64.145.94
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-  tls: true
+  port: '80'
+  server: Support.zoom.us
   type: vless
   udp: true
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   ws-opts:
     headers:
-      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+      Host: LK-FREE.crazyhearthacker.store
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.103 Safari/537.36
-    path: /
+        Gecko) Chrome/41.0.2272.118 Safari/537.36
+    path: /@Mr_crazy_Heart_Hacker
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_3|1.4MB/s
+  network: tcp
+  port: 18000
+  server: 149.88.23.207
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_4|646KB/s
+  network: raw
+  port: 18000
+  server: 149.88.23.207
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_10|2.0MB/s
+  name: NodeHub | 🇸🇬SG_5|744KB/s
   obfs: ''
   obfs-password: ''
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: '443'
-  server: vpn-sg-001.fastervpn.world
+  password: f87376e17da040ed04c9665ce8972930
+  port: '50160'
+  server: 138.2.73.238
   skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
+  sni: www.bing.com
   type: hysteria2
   up: ''
