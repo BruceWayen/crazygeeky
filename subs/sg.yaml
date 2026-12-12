@@ -1,23 +1,28 @@
 proxies:
 - cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|533KB/s
+  name: NodeHub | 🇸🇬SG_1|1.1MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
-- alterId: 0
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_2|1014KB/s
-  network: ws
-  port: 80
-  server: 13.140.68.94
-  type: vmess
-  uuid: 32adde06-2036-416a-de77-2665d5205883
-  ws-opts:
-    path: /@nkka404
+- cipher: aes-256-gcm
+  name: NodeHub | 🇸🇬SG_2|534KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.73
+  type: ss
+- client-fingerprint: chrome
+  name: NodeHub | 🇸🇬SG_3|622KB/s
+  password: UX82473651
+  port: '443'
+  server: precise-bream.otter826.click
+  skip-cert-verify: true
+  sni: precise-bream.otter826.click
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: NodeHub | 🇸🇬SG_3|531KB/s
+  name: NodeHub | 🇸🇬SG_4|537KB/s
   network: ws
   port: '443'
   server: www.zoom.us
@@ -30,65 +35,18 @@ proxies:
     headers:
       Host: matrix.phonicsindia.mobi
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/70.0.3538.67 Safari/537.36
+        Gecko) Chrome/34.0.1847.131 Safari/537.36
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
   xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: NodeHub | 🇸🇬SG_4|661KB/s
-  network: tcp
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇸🇬SG_5|777KB/s
+  obfs: ''
+  obfs-password: ''
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: '443'
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  server: 163.128.98.104
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_5|1.2MB/s
-  network: ws
-  port: '8443'
-  server: news.zoom.us
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
-  xudp: true
-- down: ''
-  fingerprint: ''
-  name: NodeHub | 🇸🇬SG_6|1.7MB/s
-  obfs: ''
-  obfs-password: ''
-  password: f87376e17da040ed04c9665ce8972930
-  port: '50160'
-  server: 138.2.73.238
+  server: vpn-sg-001.fastervpn.world
   skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: NodeHub | 🇸🇬SG_7|1.1MB/s
-  obfs: ''
-  obfs-password: ''
-  password: f87376e17da040ed04c9665ce8972930
-  port: '50160'
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: 138.2.73.238
+  sni: vpn-sg-001.fastervpn.world
   type: hysteria2
   up: ''
