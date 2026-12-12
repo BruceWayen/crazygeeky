@@ -1,52 +1,100 @@
 proxies:
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|1.1MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_2|534KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.73
-  type: ss
-- client-fingerprint: chrome
-  name: NodeHub | 🇸🇬SG_3|622KB/s
-  password: UX82473651
-  port: '443'
-  server: precise-bream.otter826.click
+- name: NodeHub | 🇸🇬SG_1|1.4MB/s
+  password: ''
+  port: 9443
+  server: 149.88.99.209
   skip-cert-verify: true
-  sni: precise-bream.otter826.click
-  type: trojan
+  tls: true
+  type: http
   udp: true
+  username: ''
+  x-toolall-mihomo: true
 - client-fingerprint: chrome
   encryption: none
-  name: NodeHub | 🇸🇬SG_4|537KB/s
-  network: ws
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇸🇬SG_2|1.1MB/s
+  network: tcp
   port: '443'
-  server: www.zoom.us
-  servername: matrix.phonicsindia.mobi
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/34.0.1847.131 Safari/537.36
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
   xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇸🇬SG_3|873KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_4|886KB/s
+  network: tcp
+  port: 18000
+  server: 149.88.23.202
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_5|778KB/s
+  network: tcp
+  port: 18000
+  server: 149.88.23.202
+  servername: 149.88.23.202
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_6|559KB/s
+  network: tcp
+  port: '18000'
+  server: 149.88.23.207
+  servername: 149.88.23.207
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- cipher: rc4-md5
+  name: NodeHub | 🇸🇬SG_7|1.2MB/s
+  password: 14fFPrbezE3HDZzsMOr6
+  port: '8080'
+  server: 68.183.235.240
+  type: ss
+  udp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_5|777KB/s
+  name: NodeHub | 🇸🇬SG_8|1.6MB/s
   obfs: ''
   obfs-password: ''
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: '443'
-  server: vpn-sg-001.fastervpn.world
+  password: f87376e17da040ed04c9665ce8972930
+  port: '50160'
+  server: 138.2.73.238
   skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
+  sni: 138.2.73.238
   type: hysteria2
   up: ''
