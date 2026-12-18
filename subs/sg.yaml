@@ -1,5 +1,5 @@
 proxies:
-- name: NodeHub | 🇸🇬SG_1|1.1MB/s
+- name: NodeHub | 🇸🇬SG_1|763KB/s
   obfs: salamander
   obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
   password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
@@ -9,25 +9,48 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  encryption: none
+- name: NodeHub | 🇸🇬SG_2|521KB/s
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: NodeHub | 🇸🇬SG_2|1.7MB/s
+  name: NodeHub | 🇸🇬SG_3|608KB/s
   network: tcp
-  port: '52014'
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 149.88.106.72
+  server: 155.117.141.16
   servername: cloudflare.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: edge
+  name: NodeHub | 🇸🇬SG_4|696KB/s
+  network: ws
+  port: '20205'
+  server: 185.220.68.226
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8a72094-baba-443c-883c-0955af2a15e2
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /@Marisa_kristi
   xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_3|2.0MB/s
+  name: NodeHub | 🇸🇬SG_5|867KB/s
   obfs: ''
   obfs-password: ''
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
@@ -39,19 +62,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_4|551KB/s
-  obfs: ''
-  obfs-password: ''
-  password: f87376e17da040ed04c9665ce8972930
-  port: '50160'
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: 138.2.73.238
-  type: hysteria2
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: NodeHub | 🇸🇬SG_5|1.2MB/s
+  name: NodeHub | 🇸🇬SG_6|708KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
