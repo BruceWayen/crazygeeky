@@ -1,36 +1,17 @@
 proxies:
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|964KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-- alpn:
-  - h3
-  name: NodeHub | 🇸🇬SG_2|615KB/s
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+- name: NodeHub | 🇸🇬SG_1|749KB/s
   port: 443
-  server: 66.90.116.144
-  sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- name: NodeHub | 🇸🇬SG_3|672KB/s
-  network: ws
-  port: 8080
-  server: 172.67.68.157
-  tls: false
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-    path: /
+  server: 154.26.138.233
+  skip-cert-verify: true
+  sni: 154.26.138.233
+  tls: true
+  type: http
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_4|596KB/s
-  network: tcp
-  port: 11371
-  server: 155.117.141.15
+  name: NodeHub | 🇸🇬SG_2|688KB/s
+  network: raw
+  port: '11371'
+  server: 178.83.114.15
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -40,10 +21,23 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_5|515KB/s
-  network: raw
-  port: 1270
-  server: 178.83.114.44
+  name: NodeHub | 🇸🇬SG_3|1000KB/s
+  network: tcp
+  port: 11371
+  server: 178.83.114.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_4|516KB/s
+  network: tcp
+  port: 11371
+  server: 178.83.114.24
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -53,7 +47,7 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_6|981KB/s
+  name: NodeHub | 🇸🇬SG_5|1.5MB/s
   obfs: ''
   obfs-password: ''
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
@@ -65,7 +59,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_7|1.0MB/s
+  name: NodeHub | 🇸🇬SG_6|1.5MB/s
   obfs: ''
   obfs-password: ''
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
@@ -77,44 +71,19 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_8|952KB/s
+  name: NodeHub | 🇸🇬SG_7|883KB/s
   obfs: ''
   obfs-password: ''
-  password: f87376e17da040ed04c9665ce8972930
-  port: '50160'
-  server: 138.2.73.238
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: '443'
+  server: 13.212.58.68
   skip-cert-verify: true
-  sni: 138.2.73.238
-  type: hysteria2
-  up: ''
-- alterId: 0
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_9|730KB/s
-  network: raw
-  port: 1270
-  server: 178.83.114.80
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- down: ''
-  fingerprint: ''
-  name: NodeHub | 🇸🇬SG_10|530KB/s
-  obfs: ''
-  obfs-password: ''
-  password: f87376e17da040ed04c9665ce8972930
-  port: '50160'
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: www.bing.com,sg
+  sni: vpn-sg-001.fastervpn.world
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_11|1.1MB/s
+  name: NodeHub | 🇸🇬SG_8|708KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
