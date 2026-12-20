@@ -1,33 +1,23 @@
 proxies:
 - cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|653KB/s
+  name: NodeHub | 🇸🇬SG_1|964KB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.107.74
+  server: 158.173.142.9
   type: ss
-- name: NodeHub | 🇸🇬SG_2|1.4MB/s
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  port: 443
-  server: 66.42.62.253
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: NodeHub | 🇸🇬SG_3|840KB/s
+  name: NodeHub | 🇸🇬SG_2|615KB/s
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: NodeHub | 🇸🇬SG_4|636KB/s
+- name: NodeHub | 🇸🇬SG_3|672KB/s
   network: ws
   port: 8080
-  server: 104.16.148.244
+  server: 172.67.68.157
   tls: false
   type: vless
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
@@ -37,10 +27,23 @@ proxies:
     path: /
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_5|588KB/s
+  name: NodeHub | 🇸🇬SG_4|596KB/s
   network: tcp
-  port: '11371'
-  server: 178.83.114.33
+  port: 11371
+  server: 155.117.141.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_5|515KB/s
+  network: raw
+  port: 1270
+  server: 178.83.114.44
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -50,7 +53,31 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_6|985KB/s
+  name: NodeHub | 🇸🇬SG_6|981KB/s
+  obfs: ''
+  obfs-password: ''
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: '443'
+  server: 18.143.172.78
+  skip-cert-verify: true
+  sni: vpn-sg-001.fastervpn.world
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇸🇬SG_7|1.0MB/s
+  obfs: ''
+  obfs-password: ''
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: '443'
+  server: 13.212.215.138
+  skip-cert-verify: true
+  sni: vpn-sg-001.fastervpn.world
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇸🇬SG_8|952KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -58,5 +85,42 @@ proxies:
   server: 138.2.73.238
   skip-cert-verify: true
   sni: 138.2.73.238
+  type: hysteria2
+  up: ''
+- alterId: 0
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_9|730KB/s
+  network: raw
+  port: 1270
+  server: 178.83.114.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇸🇬SG_10|530KB/s
+  obfs: ''
+  obfs-password: ''
+  password: f87376e17da040ed04c9665ce8972930
+  port: '50160'
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: www.bing.com,sg
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇸🇬SG_11|1.1MB/s
+  obfs: ''
+  obfs-password: ''
+  password: f87376e17da040ed04c9665ce8972930
+  port: '50160'
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: www.bing.com%2csg
   type: hysteria2
   up: ''
