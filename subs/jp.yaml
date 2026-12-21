@@ -1,0 +1,65 @@
+proxies:
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇯🇵JP_1|773KB/s
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_2|716KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46%2cjp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_3|649KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off,jp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_4|546KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%252cjp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_5|556KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%25252cjp
+  type: hysteria2
+  up: ''
