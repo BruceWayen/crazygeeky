@@ -1,23 +1,19 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: NodeHub | 🇯🇵JP_1|773KB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_2|716KB/s
+  name: NodeHub | 🇯🇵JP_1|610KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com,jp,jp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_2|563KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -29,37 +25,40 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_3|649KB/s
+  name: NodeHub | 🇯🇵JP_3|936KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off,jp
+  sni: 129.225.181.46
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_4|546KB/s
+  name: NodeHub | 🇯🇵JP_4|761KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off%252cjp
+  sni: off%252525252cjp
   type: hysteria2
   up: ''
-- down: ''
-  fingerprint: ''
-  name: NodeHub | 🇯🇵JP_5|556KB/s
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: '8443'
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off%25252cjp
-  type: hysteria2
-  up: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇯🇵JP_5|592KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  server: 38.207.136.179
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  xudp: true
