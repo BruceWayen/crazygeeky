@@ -1,34 +1,56 @@
 proxies:
 - cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|708KB/s
+  name: NodeHub | 🇸🇬SG_1|1.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.106.73
+  server: 158.173.142.9
   type: ss
-- client-fingerprint: chrome
+- name: NodeHub | 🇸🇬SG_2|735KB/s
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  client-fingerprint: chrome
   encryption: none
-  name: NodeHub | 🇸🇬SG_2|1.3MB/s
+  name: NodeHub | 🇸🇬SG_3|525KB/s
   network: ws
-  port: '8443'
-  server: 104.17.70.206
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  port: '2096'
+  server: 141.193.213.21
+  servername: specialforces.asia
   tls: true
   type: vless
   udp: true
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
   ws-opts:
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
+      Host: specialforces.asia
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/49.0.2623.112 Safari/537.36
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_3|1008KB/s
+  name: NodeHub | 🇸🇬SG_4|513KB/s
   network: raw
   port: '1270'
-  server: 178.83.114.98
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_5|605KB/s
+  network: tcp
+  port: 1270
+  server: 178.83.114.62
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -40,10 +62,11 @@ proxies:
   - ''
   alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_4|1.2MB/s
+  name: NodeHub | 🇸🇬SG_6|815KB/s
   network: tcp
   port: '18000'
   server: 149.88.23.207
+  servername: ww11.levikogjgfdd.ir
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -52,23 +75,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_5|1.1MB/s
+  name: NodeHub | 🇸🇬SG_7|555KB/s
   network: tcp
   port: 1270
-  server: 178.83.114.107
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_6|609KB/s
-  network: tcp
-  port: 1270
-  server: 178.83.114.35
+  server: 178.83.114.26
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -78,7 +88,7 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_7|1.8MB/s
+  name: NodeHub | 🇸🇬SG_8|852KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -90,7 +100,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_8|1.5MB/s
+  name: NodeHub | 🇸🇬SG_9|1.2MB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -102,7 +112,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_9|1.0MB/s
+  name: NodeHub | 🇸🇬SG_10|1.1MB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -114,7 +124,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_10|1.1MB/s
+  name: NodeHub | 🇸🇬SG_11|1.3MB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -126,7 +136,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_11|1.5MB/s
+  name: NodeHub | 🇸🇬SG_12|1.6MB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -136,22 +146,22 @@ proxies:
   sni: 138.2.73.238,sg
   type: hysteria2
   up: ''
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_12|895KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 164.37.216.9
-  type: ss
-  udp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_13|865KB/s
+  name: NodeHub | 🇸🇬SG_13|740KB/s
   obfs: salamander
-  obfs-password: 309502c4a8df10b46fb976d4a8c43f42
-  password: d042d150716709bb778cc73889cddb02
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
   port: '443'
-  server: 138.2.89.249
+  server: 66.42.62.253
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: www.cloudflare.com
   type: hysteria2
   up: ''
+- cipher: aes-256-gcm
+  name: NodeHub | 🇸🇬SG_14|562KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 155.117.215.9
+  type: ss
+  udp: true
