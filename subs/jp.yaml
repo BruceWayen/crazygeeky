@@ -1,0 +1,112 @@
+proxies:
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_1|915KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com,jp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_2|979KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%2cjp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_3|534KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%2cjp%2cjp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_4|752KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%2525252cjp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_5|665KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off,jp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_6|746KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46,jp,jp
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_7|638KB/s
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: '8443'
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46,jp
+  type: hysteria2
+  up: ''
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇯🇵JP_8|514KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: NodeHub | 🇯🇵JP_9|745KB/s
+  obfs: ''
+  obfs-password: ''
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: '443'
+  server: 185.184.223.135
+  skip-cert-verify: true
+  sni: 185.184.223.135
+  type: hysteria2
+  up: ''
