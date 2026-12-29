@@ -1,53 +1,35 @@
 proxies:
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|1.3MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.18
-  type: ss
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_2|724KB/s
-  network: raw
-  port: '11371'
-  server: 178.83.114.42
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇸🇬SG_3|833KB/s
-  network: tcp
-  port: 1270
-  server: 149.88.107.51
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: chrome
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: NodeHub | 🇸🇬SG_4|748KB/s
+  name: NodeHub | 🇸🇬SG_1|835KB/s
   network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
+  port: '443'
+  server: of.interviewpig.xyz
+  servername: of.interviewpig.xyz
   tls: true
   type: vless
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
+  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_2|739KB/s
+  network: tcp
+  port: '1270'
+  server: 178.83.114.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_5|671KB/s
+  name: NodeHub | 🇸🇬SG_3|1.0MB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -59,7 +41,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_6|531KB/s
+  name: NodeHub | 🇸🇬SG_4|1.1MB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -71,7 +53,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_7|1.3MB/s
+  name: NodeHub | 🇸🇬SG_5|604KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -83,7 +65,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_8|1.0MB/s
+  name: NodeHub | 🇸🇬SG_6|572KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -95,7 +77,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_9|712KB/s
+  name: NodeHub | 🇸🇬SG_7|669KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -107,7 +89,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_10|688KB/s
+  name: NodeHub | 🇸🇬SG_8|1.5MB/s
   obfs: salamander
   obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
   password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
@@ -117,17 +99,3 @@ proxies:
   sni: www.cloudflare.com
   type: hysteria2
   up: ''
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_11|764KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 164.37.216.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_12|648KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 155.117.215.9
-  type: ss
-  udp: true
