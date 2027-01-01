@@ -1,29 +1,32 @@
 proxies:
 - cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_1|1.1MB/s
+  name: NodeHub | 🇸🇬SG_1|733KB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.9
+  server: 95.134.118.18
   type: ss
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_2|834KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_3|1.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.18
-  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: NodeHub | 🇸🇬SG_2|636KB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4
+    short-id: 75f8e8aa8cebf3d9
+  server: 142.249.63.51
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
+  uuid: e627a516-1933-4eb0-aab9-8bc5083ddc7c
+  xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_4|759KB/s
+  name: NodeHub | 🇸🇬SG_3|929KB/s
   network: tcp
-  port: 11371
-  server: 147.136.86.6
+  port: '11371'
+  server: 82.110.49.6
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -33,10 +36,23 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: NodeHub | 🇸🇬SG_5|593KB/s
+  name: NodeHub | 🇸🇬SG_4|922KB/s
   network: tcp
   port: 11371
-  server: 87.229.48.15
+  server: 178.83.114.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NodeHub | 🇸🇬SG_5|702KB/s
+  network: tcp
+  port: 11371
+  server: 178.83.114.60
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -46,7 +62,7 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_6|1.6MB/s
+  name: NodeHub | 🇸🇬SG_6|875KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -58,7 +74,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_7|1.2MB/s
+  name: NodeHub | 🇸🇬SG_7|557KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -70,7 +86,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_8|913KB/s
+  name: NodeHub | 🇸🇬SG_8|945KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
@@ -80,28 +96,9 @@ proxies:
   sni: www.bing.com%252csg
   type: hysteria2
   up: ''
-- cipher: aes-256-gcm
-  name: NodeHub | 🇸🇬SG_9|636KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 155.117.215.9
-  type: ss
-  udp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇸🇬SG_10|617KB/s
-  obfs: ''
-  obfs-password: ''
-  password: f87376e17da040ed04c9665ce8972930
-  port: '50160'
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: NodeHub | 🇸🇬SG_11|541KB/s
+  name: NodeHub | 🇸🇬SG_9|810KB/s
   obfs: ''
   obfs-password: ''
   password: f87376e17da040ed04c9665ce8972930
