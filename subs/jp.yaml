@@ -1,74 +1,43 @@
 proxies:
-- cipher: aes-256-gcm
-  name: NodeHub | 🇯🇵JP_1|560KB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  type: ss
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇯🇵JP_2|809KB/s
-  network: tcp
-  port: '1270'
-  server: 82.47.148.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: NodeHub | 🇯🇵JP_3|712KB/s
-  network: tcp
-  port: 443
-  server: 116.206.92.180
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  xudp: true
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_4|801KB/s
+  name: NodeHub | 🇯🇵JP_1|1.1MB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off%252cjp%252cjp
+  sni: bing.com,jp,jp
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_5|891KB/s
+  name: NodeHub | 🇯🇵JP_2|690KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%252525252cjp
+  sni: 129.225.181.46%252cjp%252cjp
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_6|1015KB/s
+  name: NodeHub | 🇯🇵JP_3|563KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: 129.225.181.46%2cjp
+  sni: off,jp,jp
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_7|594KB/s
+  name: NodeHub | 🇯🇵JP_4|836KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -80,37 +49,37 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_8|653KB/s
+  name: NodeHub | 🇯🇵JP_5|732KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%25252cjp
+  sni: off%252cjp
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_9|638KB/s
+  name: NodeHub | 🇯🇵JP_6|722KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off%25252cjp
+  sni: 129.225.181.46,jp,jp
   type: hysteria2
   up: ''
 - down: ''
   fingerprint: ''
-  name: NodeHub | 🇯🇵JP_10|559KB/s
+  name: NodeHub | 🇯🇵JP_7|701KB/s
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: '8443'
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: 129.225.181.46
+  sni: off%252525252cjp
   type: hysteria2
   up: ''
